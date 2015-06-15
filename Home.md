@@ -1,0 +1,1 @@
+MetaUML is a GNU GPL MetaPost library for creating UML diagrams, using a textual notation.
