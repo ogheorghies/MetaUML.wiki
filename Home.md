@@ -1,5 +1,3 @@
-MetaUML is a MetaPost library for creating UML diagrams, using a textual notation. MetaUML is particularly useful for LaTeX work.
+MetaUML is a MetaPost library for creating UML diagrams, using a textual notation. [Try online.](http://metauml.denksoft.com/)
 
-[MetaUML Live!](http://metauml.denksoft.com/) is a tool for creating UML diagrams online.
-
-MetaUML supports class diagrams, package diagrams, activity diagrams, state machine diagrams, use case diagrams, and component diagrams.
+Supported diagrams: class, package, activity, state machine, use case, component.
