@@ -4,7 +4,7 @@ You can [try MetaUML online](http://metauml.denksoft.com/) by loading one of the
 
 Supported diagrams: class, package, activity, state machine, use case, component.
 
-![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-class.png)
+![OverviewClass](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-class.png)
 ![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-activity.png)
 ![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-usecase.png)
 
