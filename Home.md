@@ -14,4 +14,4 @@ Miscelaneous: [[notes|Notes]].
 ![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-note.png)
 ![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-package.png)
 
-[[Frequently Asked Questions:FAQ]]
+[[Frequently Asked Questions|FAQ]]
