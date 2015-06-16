@@ -1,6 +1,6 @@
 MetaUML is a MetaPost library for creating UML diagrams, using a textual notation. 
 
-You can [try MetaUML online](http://metauml.denksoft.com/).
+You can [try MetaUML online](http://metauml.denksoft.com/) by loading one of the available examples.
 
 Supported diagrams: class, package, activity, state machine, use case, component.
 
