@@ -2,9 +2,9 @@ MetaUML is a MetaPost library for creating UML diagrams, using a textual notatio
 
 You can [try MetaUML online](http://metauml.denksoft.com/) by loading one of the available examples.
 
-Supported diagrams: class, package, activity, state machine, use case, component.
+Supported diagrams: [[class|Class]], [[package|Package]], [[activity|Activity]], [[state machine|StateMachine]], [[use case|UseCase]], [[component|Component]].
 
-[![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-class.png)][OverviewClass]
+![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-class.png)
 ![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-activity.png)
 ![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/overview-usecase.png)
 
