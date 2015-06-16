@@ -3,7 +3,7 @@
 Package.P("An important", "package")();
 drawObject(P);
 ```
-![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/package-1.png)
+![](https://raw.githubusercontent.com/ogheorghies/MetaUML/master/images/docs/package-2.png)
 ```
 Class.A("A")()();
 Class.B("B")()();
