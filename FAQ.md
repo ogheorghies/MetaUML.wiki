@@ -4,7 +4,7 @@ MetaUML is bundled with TeX distributions such as TeX Live, so no additional set
 
 ###How do I create a simple MetaUML diagram?
 
-Create a file called `example.mp` with the following contents:
+Create a file named `example.mp`, with the following contents:
 
 ```
 input metauml;
