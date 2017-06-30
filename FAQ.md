@@ -2,7 +2,7 @@
 
 MetaUML is bundled with TeX distributions such as TeX Live, so no additional setup steps are usually required.
 
-###How do I create a simple MetaUML diagram?
+### How do I create a simple MetaUML diagram?
 
 Create a file named `example.mp`, with the following contents:
 
@@ -27,7 +27,7 @@ If a PDF file is needed, run the following command instead:
 mptopdf example.mp
 ```
 
-###How do I include MetaUML diagrams in my LaTeX article?
+### How do I include MetaUML diagrams in my LaTeX article?
 
 Create a file called `example.tex` with the following contents:
 
@@ -54,7 +54,7 @@ mpost example.mp
 pdflatex example.tex
 ```
 
-###Why do I get strange errors when defining multiple diagrams?
+### Why do I get strange errors when defining multiple diagrams?
 
 You might have used the same entity name in more than one diagram, as is the case with `A` below:
 
@@ -89,4 +89,3 @@ beginfig(2);
 endfig;
 end
 ```
-
